@@ -1,0 +1,35 @@
+
+[cols="3,2,2,1,2,1,6",options="header"]
+|===
+| название (источник)
+| страница журнала
+| Scopus
+| ВАК
+| Белый список
+| частота публикаций в год
+| тематики публикации (релевантные под формальные языки)
+
+| https://elibrary.ru/title_about_new.asp?id=32749[Научно-технический вестник информационных технологий, механики и оптики]
+| https://ntv.ifmo.ru/[https://ntv.ifmo.ru/]
+| https://www.scimagojr.com/journalsearch.php?clean=0&q=21101030114&tip=sid[Q4 (SJR 0.155, 2024)]
+| https://vak.gisnauka.ru/s3-files/01cc80c69fae4988a0246a8f5e2774e7%3Afisgna/public/media/uploaded/news_files/95b18614-ac93-490c-9650-0b545506660c/14538a82-e232-4d0b-bd6f-e77b99baad07.pdf[К2]
+| https://journalrank.rcsi.science/ru/record-sources/subject-categories/28409/?order=Asc&page=1&pagesize=50&sort=TypeId[уровень 2]
+| 6
+| информационные технологии и информатика; программная инженерия; алгоритмы и структуры данных; анализ/обработка данных; ИИ/ML (если есть формализация/доказательная часть); информационные системы; формальные методы в ПО (верификация, модель-чекинг), языки/грамматики как часть методов/инструментов
+
+| https://www.ispras.ru/en/proceedings/[Труды Института системного программирования РАН (Proceedings of ISP RAS)]
+| https://www.ispras.ru/en/proceedings/recent-issues.php[https://www.ispras.ru/en/proceedings/recent-issues.php]
+| -
+| https://bibl-stgau.ru/images/Files/list_vak_2024.pdf[К1]
+| https://journalrank.rcsi.science/ru/record-sources/indicators/29974/?order=Asc&page=1&pagesize=50&sort=TypeId[уровень 2]
+| 6
+| системное программирование; языки программирования; компиляторы/интерпретаторы; статический/динамический анализ программ; формальная спецификация и верификация; анализ грамматик/парсинг; проверка свойств программ (safety/security); трансляция, оптимизации, промежуточные представления
+
+| https://ljm.kpfu.ru/[Lobachevskii Journal of Mathematics]
+| https://www.pleiades.online/en/journal/lobjmat/sub/[страница издателя (Pleiades)]
+| https://www.scimagojr.com/journalsearch.php?q=24479&tip=sid[Q2 (SJR 0.435, 2024)]
+| https://vak.gisnauka.ru/s3-files/01cc80c69fae4988a0246a8f5e2774e7%3Afisgna/public/media/uploaded/news_files/b40db6d3-8ec7-44c6-9b5d-a7dd3b88b759/20d0fed5-baa2-4442-8973-b286005_JE2w0Kj.pdf[в Перечне по МБД (категория ВАК отсутствует)]
+| https://journalrank.rcsi.science/ru/record-sources/details/14638/[уровень 2]
+| 12
+| дискретная математика и теоретическая информатика; математическая логика; алгебра/теория категорий (если завязано на автоматы/грамматики); комбинаторика; формальные модели вычислений; теоретические аспекты парсинга/грамматик; алгоритмы на структурах, связанных с формальными языками
+|===
