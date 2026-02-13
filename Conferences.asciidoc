@@ -1,0 +1,76 @@
+при сборе некоторой информации использовались нейросети. перепроверьте, пожалуйста, критичные моменты
+
+[cols="3,2,2,4,2,3",options="header"]
+|===
+| название | страна | тип | журнал/процедингс публикации (где выходит) | когда обычно проходит (месяц) | когда обычно call for papers / submission (месяц)
+
+| https://2025.splashcon.org/home/sas-2025[SAS 2025 (Static Analysis Symposium)]
+| Сингапур
+| симпозиум (co-located со SPLASH)
+| Springer LNCS (proceedings)
+| октябрь
+| май (paper deadline: 11 May 2025)
+
+| https://pldi26.sigplan.org/home/SOAP-2026[SOAP 2026 (State Of the Art in Program Analysis)]
+| США (Boulder, CO)
+| воркшоп при PLDI
+| workshop proceedings / ACM-формат (обычно через ACM DL)
+| июнь (16 Jun 2026)
+| март (submission: 3 Mar 2026)
+
+| https://conf.researchr.org/home/sle-2026[SLE 2026 (Software Language Engineering)]
+| Франция (Rennes)
+| конференция (SIGPLAN, co-located со STAF)
+| ACM Digital Library (proceedings)
+| конец июня – начало июля
+| февраль–март (abstract: 27 Feb 2026; paper: 6 Mar 2026)
+
+| https://pldi26.sigplan.org/track/pldi-2026-papers[PLDI 2026]
+| США (Boulder, CO)
+| топ-конференция SIGPLAN
+| PACMPL Issue PLDI 2026
+| июнь (15–19 Jun 2026)
+| ноябрь (submission: 13 Nov 2025)
+
+| https://conf.researchr.org/home/POPL-2026[POPL 2026]
+| Франция (Rennes)
+| топ-конференция SIGPLAN/SIGACT
+| PACMPL Issue POPL 2026
+| январь (11–17 Jan 2026)
+| июль (submission: 10 Jul 2025)
+
+| https://2026.ecoop.org/track/ecoop-2026-technical-papers[ECOOP 2026]
+| Бельгия (Brussels)
+| конференция
+| Dagstuhl LIPIcs (open access proceedings)
+| конец июня – начало июля (29 Jun – 3 Jul 2026)
+| ноябрь + февраль (R1: 27 Nov 2025; R2: 12 Feb 2026)
+
+| https://2026.splashcon.org/track/oopsla-2026[OOPSLA (SPLASH 2026)]
+| США (Oakland, CA)
+| топ-трек/конференция в рамках SPLASH
+| PACMPL (OOPSLA)
+| октябрь (SPLASH 2026: 3–9 Oct)
+| октябрь + март (R1: 10 Oct 2025; R2: 17 Mar 2026)
+
+| https://syrcose.ispras.ru/?q=node%2F19[SYRCoSE 2025]
+| Россия (Пятигорск)
+| коллоквиум/школа-семинар
+| по регламенту года (см. CfP/страницу выпуска)
+| май (29–31 May 2025)
+| март–апрель (deadline: 31 Mar 2025; extension: 11 Apr 2025)
+
+| https://www.isprasopen.ru/en/[ISP RAS Open Conference 2025]
+| Россия (Москва)
+| конференция
+| Proceedings of Ivannikov ISP RAS Open Conference
+| декабрь (9–10 Dec 2025)
+| сентябрь (submission deadline: 15 Sep 2025)
+
+| https://ivannikov-ws.org/en/[Ivannikov Memorial Workshop 2025 / «Иванниковские чтения»]
+| Россия (Иркутск)
+| воркшоп
+| Proceedings of ISP RAS (журнал/сборник ИСП РАН)
+| июнь
+| май (materials submission: 22 May 2025)
+|===
